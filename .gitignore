@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# FreqTrade specific
+user_data/data/
+user_data/backtest_results/
+user_data/hyperopt_results/
+user_data/logs/
+user_data/models/
+user_data/plot/
+user_data/*.db
+user_data/*.sqlite
+user_data/hyperopt.lock
+user_data/.last_result.json
+
+# Temporary and archive files
+temp_*/
+archive/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+
+# Environment variables (may contain API keys)
+.env
+*.env
+
+# Data files
+*.feather
+*.parquet
+*.csv
+*.json.gz
+*.pkl
+*.pickle
+
+# Backtest and optimization results
+backtest-result-*.json
+backtest-result-*.zip
+backtest-result-*.meta.json
+*.fthypt
+hyperopt_tickerdata.pkl
+
+# Claude Code settings (local only)
+.claude/settings.local.json
+
+# Market change data
+*_market_change.feather
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Analysis outputs
+user_data/analysis/
+user_data/phase*.json
+strategy_comparison_results.csv

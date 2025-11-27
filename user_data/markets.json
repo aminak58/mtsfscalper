@@ -1,0 +1,182 @@
+{
+    "BTC/USDT:USDT": {
+        "id": "BTCUSDT",
+        "symbol": "BTC/USDT:USDT",
+        "base": "BTC",
+        "quote": "USDT",
+        "settle": "USDT",
+        "type": "swap",
+        "spot": false,
+        "margin": false,
+        "swap": true,
+        "future": false,
+        "option": false,
+        "active": true,
+        "contract": true,
+        "linear": true,
+        "inverse": false,
+        "contractSize": 0.01,
+        "expiry": null,
+        "expiryDatetime": null,
+        "strike": null,
+        "optionType": null,
+        "precision": {
+            "amount": 3,
+            "price": 1
+        },
+        "limits": {
+            "leverage": {
+                "min": 1.0,
+                "max": 125.0
+            },
+            "amount": {
+                "min": 0.001,
+                "max": 1000.0
+            },
+            "price": {
+                "min": 0.1,
+                "max": 1000000.0
+            },
+            "cost": {
+                "min": 5.0,
+                "max": null
+            }
+        },
+        "info": {}
+    },
+    "ETH/USDT:USDT": {
+        "id": "ETHUSDT",
+        "symbol": "ETH/USDT:USDT",
+        "base": "ETH",
+        "quote": "USDT",
+        "settle": "USDT",
+        "type": "swap",
+        "spot": false,
+        "margin": false,
+        "swap": true,
+        "future": false,
+        "option": false,
+        "active": true,
+        "contract": true,
+        "linear": true,
+        "inverse": false,
+        "contractSize": 0.01,
+        "expiry": null,
+        "expiryDatetime": null,
+        "strike": null,
+        "optionType": null,
+        "precision": {
+            "amount": 3,
+            "price": 2
+        },
+        "limits": {
+            "leverage": {
+                "min": 1.0,
+                "max": 125.0
+            },
+            "amount": {
+                "min": 0.001,
+                "max": 1000000.0
+            },
+            "price": {
+                "min": 0.01,
+                "max": 1000000.0
+            },
+            "cost": {
+                "min": 5.0,
+                "max": null
+            }
+        },
+        "info": {}
+    },
+    "DOGE/USDT:USDT": {
+        "id": "DOGEUSDT",
+        "symbol": "DOGE/USDT:USDT",
+        "base": "DOGE",
+        "quote": "USDT",
+        "settle": "USDT",
+        "type": "swap",
+        "spot": false,
+        "margin": false,
+        "swap": true,
+        "future": false,
+        "option": false,
+        "active": true,
+        "contract": true,
+        "linear": true,
+        "inverse": false,
+        "contractSize": 1.0,
+        "expiry": null,
+        "expiryDatetime": null,
+        "strike": null,
+        "optionType": null,
+        "precision": {
+            "amount": 0,
+            "price": 5
+        },
+        "limits": {
+            "leverage": {
+                "min": 1.0,
+                "max": 125.0
+            },
+            "amount": {
+                "min": 10.0,
+                "max": 10000000.0
+            },
+            "price": {
+                "min": 0.00001,
+                "max": 10.0
+            },
+            "cost": {
+                "min": 5.0,
+                "max": null
+            }
+        },
+        "info": {}
+    },
+    "SOL/USDT:USDT": {
+        "id": "SOLUSDT",
+        "symbol": "SOL/USDT:USDT",
+        "base": "SOL",
+        "quote": "USDT",
+        "settle": "USDT",
+        "type": "swap",
+        "spot": false,
+        "margin": false,
+        "swap": true,
+        "future": false,
+        "option": false,
+        "active": true,
+        "contract": true,
+        "linear": true,
+        "inverse": false,
+        "contractSize": 0.01,
+        "expiry": null,
+        "expiryDatetime": null,
+        "strike": null,
+        "optionType": null,
+        "precision": {
+            "amount": 2,
+            "price": 3
+        },
+        "limits": {
+            "leverage": {
+                "min": 1.0,
+                "max": 125.0
+            },
+            "amount": {
+                "min": 0.1,
+                "max": 1000000.0
+            },
+            "price": {
+                "min": 0.001,
+                "max": 1000000.0
+            },
+            "cost": {
+                "min": 5.0,
+                "max": null
+            }
+        },
+        "info": {}
+    }
+}
